@@ -1,4 +1,3 @@
-# Troubleshooting Guide
 This guide aims to help you resolve common issues without needing to file a bug report.
 
 ## Nothing Happens When I Install the Mod / My Textures Look Strange
