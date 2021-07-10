@@ -1,1 +1,1 @@
-_Please report errors or suggest improvements to this wiki using the "documentation" label on the [issue tracker](https://github.com/soir20/MoreMcmeta/issues)._
+Please report errors or suggest improvements to this wiki using the "documentation" label on the [issue tracker](https://github.com/soir20/MoreMcmeta/issues).
