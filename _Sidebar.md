@@ -1,4 +1,5 @@
 **Dev Docs** are written for developers.
+* [Dev Docs: Package Structure](https://github.com/soir20/MoreMcmeta/wiki/Dev-Docs:-Package-Structure)
 * [Dev Docs: Timeline](https://github.com/soir20/MoreMcmeta/wiki/Dev-Docs:-Timeline)
 * [Dev Docs: Unit Testing](https://github.com/soir20/MoreMcmeta/wiki/Dev-Docs:-Unit-Testing)
 
