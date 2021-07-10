@@ -11,9 +11,9 @@ This guide aims to help you resolve common issues without needing to file a bug 
     
 3. Make sure you downloaded the mod from an [official site](../../README.md#download).
 
-4. Check that you are using a Forge profile in the Minecraft launcher.
+4. Check that you are using a Forge or Fabric profile in the Minecraft launcher.
 
-5. Ensure you installed the mod in the `mods` folder associated with your Forge launcher profile.
+5. Ensure you installed the mod in the `mods` folder associated with your Forge or Fabric launcher profile.
 
 6. Try removing all other mods. If MoreMcmeta works alone, there may be a compatibility issue. Add mods back to determine which one is causing the problem.
    * Please [report](https://github.com/soir20/MoreMcmeta/issues) the issue. However, compatibility issues with coremods or mods that alter Minecraft's texturing process will likely not be resolved.
@@ -34,9 +34,9 @@ Animating a texture requires updating many pixels—the game has to do more work
 
 The game has to do even more work when frames are interpolated. It has to calculate the color of each pixel in the interpolated frame from the current frame and the next frame. Storing all of these interpolated frames for numerous textures does not work well because it would require a significant amount of memory.
 
-To reduce the amount of work required for rendering, MoreMcmeta analyzes your textures when they are first loaded (usually during world startup). It determines which pixels change throughout the animation. Then it selectively interpolates the pixels that change. For example, about 50% or more of a GUI texture's pixels can be skipped.
+To reduce the amount of work required for rendering, MoreMcmeta analyzes your textures when they are first loaded (during game startup or when you change your resource packs). It determines which pixels change throughout the animation. Then it selectively interpolates the pixels that change. For example, about 50% or more of a GUI texture's pixels can be skipped because they are transparent space.
 
-MoreMcmeta also only ticks (updates) the textures it controls when they are rendered, instead of updating them on every tick like block textures. This means GUIs that aren't open and mobs that aren't visible won't contribute to the frame rendering time.
+MoreMcmeta also only ticks (updates) most of the textures it controls when they are rendered, instead of updating them on every tick like block textures. This means GUIs that aren't open and mobs that aren't visible won't contribute to the frame rendering time.
 
 ## Other Issues
 Please ensure that you downloaded MoreMcmeta from an [official site](../../README.md#download) and are using the latest `.jar` file for your Minecraft version.
