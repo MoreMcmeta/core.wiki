@@ -1,6 +1,6 @@
 Welcome to the MoreMcmeta wiki!
 
-This wiki has two types of documentation: for developers and for regular users and resource pack authors. The sidebar has an organized list of all pages.
+This wiki has two types of documentation: one for developers and one for regular users and resource pack authors. The sidebar has an organized list of all pages.
 
 ## I'm a Developer
 **Dev Docs** are written for developers or technically-knowledgeable people interested in how MoreMcmeta works. If you're looking for an overview of what MoreMcmeta does from a technical perspective, the [timeline](https://github.com/soir20/MoreMcmeta/wiki/Dev-Docs:-Timeline) is a good place to start.
