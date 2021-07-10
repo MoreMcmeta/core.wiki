@@ -8,7 +8,7 @@ MoreMcmeta responds to a series of events in Minecraft that are not immediately 
 * A client tick listener that will update built animated textures is registered.
 * MoreMcmeta wraps Minecraft's default resource manager with a special custom one before any vanilla listeners have been added.
 * Minecraft adds vanilla resource reload listeners to the custom resource manager. The manager delegates those listeners to the vanilla manager, except it tells those listeners to use the custom manager to gather resources during reloading.
-* Resource reloading on startup begins. Animated textures are loaded and queued in a pre-built state. Empty textures are loaded into the texture manager for the locations of animated textures.
+* Resource reloading on startup begins. Animated textures are loaded in parallel and queued in a pre-built state. Empty textures are loaded into the texture manager for the locations of animated textures.
     * Loading empty textures into the texture manager prevents preloaded textures (like title screen textures) from adding themselves back after resource reloading completes. It also disables preloading for animated textures in case MoreMcmeta's listener finishes before preloading completes.
 * Most vanilla listeners finish reloading. The texture manager resets itself, triggering preloaded textures to register themselves again asynchronously. The preloaded textures in animated texture locations that were removed will not reset.
 * Texture stitching finishes.
