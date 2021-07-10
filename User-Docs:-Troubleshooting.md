@@ -1,15 +1,15 @@
 This guide aims to help you resolve common issues without needing to file a bug report.
 
 ## Nothing Happens When I Install the Mod / My Textures Look Strange
-1. Make sure you've [animated a texture](ANIMATION-FORMAT.md). MoreMcmeta doesn't change the game until you animate a texture. See the default pack in the next bullet.
+1. Make sure you've [animated a texture](https://github.com/soir20/MoreMcmeta/wiki/User-Docs:-Animation-Format). MoreMcmeta doesn't change the game until you animate a texture. See the default pack in the next bullet.
 
 2. Try using the [trial resource pack](https://www.curseforge.com/minecraft/texture-packs/moremcmeta-demo). If the trial textures work, there may be an issue with your textures.
    * Use a [JSON validator](https://jsonlint.com/) to detect syntax issues in your `.moremcmeta` files.
    * Make sure your animation data has a `.moremcmeta` extension, **not** an `.mcmeta` extension.
-   * Check the [Animation Format Guide](ANIMATION-FORMAT.md). In particular, make sure you defined a width and height for rectangular frames.
+   * Check the [Animation Format Guide](https://github.com/soir20/MoreMcmeta/wiki/User-Docs:-Animation-Format). In particular, make sure you defined a width and height for rectangular frames.
    * Please [report](https://github.com/soir20/MoreMcmeta/issues) the issue if you can't determine the cause. Include the textures/`.moremcmeta` files you are using.
     
-3. Make sure you downloaded the mod from an [official site](../../README.md#download).
+3. Make sure you downloaded the mod from an [official site](https://github.com/soir20/MoreMcmeta/blob/main/README.md#download).
 
 4. Check that you are using a Forge or Fabric profile in the Minecraft launcher.
 
@@ -39,6 +39,6 @@ To reduce the amount of work required for rendering, MoreMcmeta analyzes your te
 MoreMcmeta also only ticks (updates) most of the textures it controls when they are rendered, instead of updating them on every tick like block textures. This means GUIs that aren't open and mobs that aren't visible won't contribute to the frame rendering time.
 
 ## Other Issues
-Please ensure that you downloaded MoreMcmeta from an [official site](../../README.md#download) and are using the latest `.jar` file for your Minecraft version.
+Please ensure that you downloaded MoreMcmeta from an [official site](https://github.com/soir20/MoreMcmeta/blob/main/README.md#download) and are using the latest `.jar` file for your Minecraft version.
 
 If that does not resolve the problem, [report a bug](https://github.com/soir20/MoreMcmeta/issues). Include screenshots of the issue and example texture/`.moremcmeta` files.
