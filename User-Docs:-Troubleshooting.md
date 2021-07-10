@@ -21,13 +21,15 @@ This guide aims to help you resolve common issues without needing to file a bug 
 7. If all else fails, [report](https://github.com/soir20/MoreMcmeta/issues) the problem. Include any textures/`.moremcmeta` files that are not working.
 
 ## Low FPS/Client Lag
+So far, users have not reported lag issues with MoreMcmeta. However, this section may help you reduce lag from MoreMcmeta if you do experience it.
+
 Although you can install MoreMcmeta on a server without errors, it only does client-side work. Therefore, MoreMcmeta probably isn't the culprit if you're experiencing tick lag (block breaking delays, etc.).
 
 However, if you are experiencing client-side lag, try these steps:
 1. Remove MoreMcmeta from your `mods` folder to check if the lag issue persists. If you still have lag, MoreMcmeta probably isn't the cause.
-2. Disable interpolation on each of your textures. Interpolation isn't enabled by default, so if you or your resource pack didn't enable it for a texture, you don't have to do anything.
+2. Disable interpolation and daytime sync on each of your textures. Neither setting is enabled by default, so if you or your resource pack didn't enable it for a texture, you don't have to do anything.
 3. Remove a few of the largest animated textures in your resource pack (the largest by individual frame size, not number of frames).
-4. [Report](https://github.com/soir20/MoreMcmeta/issues) the problem. Please include your hardware information (graphics card manufacturer/series) and your resource pack.
+4. [Report](https://github.com/soir20/MoreMcmeta/issues) the problem. Please include your hardware information (graphics card manufacturer/series), your resource pack, and your mod list.
 
 ### How Does MoreMcmeta Minimize Lag?
 Animating a texture requires updating many pixels—the game has to do more work to render a frame. Because of this, animating many textures with MoreMcmeta can cause lag.
