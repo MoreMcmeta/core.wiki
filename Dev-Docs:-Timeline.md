@@ -13,7 +13,7 @@ MoreMcmeta responds to a series of events in Minecraft that are not immediately 
 * Most vanilla listeners finish reloading. The texture manager resets itself, triggering preloaded textures to register themselves again asynchronously. The preloaded textures in animated texture locations that were removed will not reset.
 * Texture stitching finishes.
 * The custom resource manager fires a callback to indicate that all reload listeners have completed. It tells the pre-built texture queue to finish the building process. The queue searches the texture atlases to determine if an animated texture is a sprite and adds special upload code if so. The built texture is then added to the texture manager and begins ticking.
-* Animated textures begin responding to various events and execute the listeners added before they were built. 
+* Animated textures begin responding to binding, tick, and other events and execute the listeners added before they were built. 
 * Preloaded textures finish resetting themselves.
 * The player loads a world. Daytime-synced textures fast-forward their animation to the correct point.
 * If the player changes their resource packs to cause a reload, the old animated textures are cleared and stop updating. The loading process begins again.
