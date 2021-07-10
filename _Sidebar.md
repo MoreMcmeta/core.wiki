@@ -1,0 +1,1 @@
+**Dev Docs** are written for developers. **User Docs** are written for regular Minecraft players.
