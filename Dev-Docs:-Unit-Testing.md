@@ -1,6 +1,6 @@
 Most of MoreMcmeta's components are fully unit tested. As much as possible, code is written to be fairly independent of Minecraft's code to improve testability and minimize changes between Minecraft versions. Testing includes exception testing and null conditions.
 
-Some "unit tests" are closer to integration tests because they are not useful by themselves or contain little logic, such as the texture components.
+Some "unit tests" are closer to integration tests because the component is not useful by itself or contains little logic, such as the texture components.
 
 It is not realistic to try and unit test 100% of MoreMcmeta's code since it uses Minecraft classes that are not easily testable, like the texture atlas. However, there are a few ways to improve code coverage in a modding environment.
 
