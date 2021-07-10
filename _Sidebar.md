@@ -1,1 +1,6 @@
-**Dev Docs** are written for developers. **User Docs** are written for regular Minecraft players.
+**Dev Docs** are written for developers.
+* [Dev Docs: Timeline](https://github.com/soir20/MoreMcmeta/wiki/Dev-Docs:-Timeline)
+
+**User Docs** are written for regular Minecraft players and resource pack authors.
+* [User Docs: Animation Format](https://github.com/soir20/MoreMcmeta/wiki/User-Docs:-Animation-Format)
+* [User Docs: Troubleshooting](https://github.com/soir20/MoreMcmeta/wiki/User-Docs:-Troubleshooting)
