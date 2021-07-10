@@ -8,5 +8,5 @@ It is not realistic to try and unit test 100% of MoreMcmeta's code since it uses
 * **Dependency injection.** Most units accept other units in their constructor. Interfaces are often helpful.
 * **Composition over inheritance.** That's not to say inheritance is always bad, but composition allows you to mock units and reason about code more easily.
 * **Adapters.** The `adapters` package contains code that wraps difficult-to-test Minecraft code in an interface that MoreMcmeta needs.
-* **Separation of concerns.** You can often isolate difficult-to-test code from testable code. For example, the ChangingPointsReader class is easily testable because it was separated from the AnimatedTextureReader, which deals with file I/O.
-* **Render system calls.** `RenderSystem.recordRenderCall()` is useful to execute code that must be on the render thread and will crash in tests.
+* **Separation of concerns.** You can often isolate difficult-to-test code from testable code. For example, the `ChangingPointsReader` class is easily testable because it was separated from the `AnimatedTextureReader`, which deals with file I/O.
+* **Render system calls.** `RenderSystem.recordRenderCall()` is useful to "ignore" code that must be on the render thread and will crash in tests.
