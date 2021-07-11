@@ -8,8 +8,8 @@ MoreMcmeta responds to a series of events in Minecraft that are not immediately 
 * A client tick listener that will update built animated textures is registered.
 * MoreMcmeta wraps Minecraft's default resource manager with a special custom one before any vanilla listeners have been added.
 * Minecraft adds vanilla resource reload listeners to the custom resource manager. The manager delegates those listeners to the vanilla manager, except it tells those listeners to use the custom manager to gather resources during reloading.
-* Resource reloading on startup begins. Animated textures are loaded in parallel and queued in a pre-built state. Empty textures are loaded into the texture manager for the locations of animated textures.
-    * Loading empty textures into the texture manager prevents preloaded textures (like title screen textures) from adding themselves back after resource reloading completes. It also disables preloading for animated textures in case MoreMcmeta's listener finishes before preloading completes.
+* Resource reloading on startup begins. Animated textures are loaded in parallel and queued in a pre-built state. Any preloaded textures that have the same location as animated ones are removed.
+    * Removing preloaded textures from the texture manager prevents the preloaded textures (like title screen textures) from adding themselves back after resource reloading completes. It also disables preloading for animated textures in case MoreMcmeta's listener finishes before preloading completes.
 * Most vanilla listeners finish reloading. The texture manager resets itself, triggering preloaded textures to register themselves again asynchronously. The preloaded textures in animated texture locations that were removed will not reset.
 * Texture stitching finishes.
 * The custom resource manager fires a callback to indicate that all reload listeners have completed. It tells the pre-built texture queue to finish the building process. The queue searches the texture atlases to determine if an animated texture is a sprite and adds special upload code if so. The built texture is then added to the texture manager and begins ticking.
