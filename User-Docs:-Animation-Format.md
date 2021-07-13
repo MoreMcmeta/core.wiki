@@ -69,7 +69,7 @@ All of these properties are optional. The default value will be used if you do n
 | `"blur"` | blurs the texture | boolean | `false`
 | `"clamp"` | prevents the texture from repeating. Only use `true` when undesirable repeating is visible. | boolean | `false`
 | `"interpolate"` | generates transitional frames between frames that are longer than one tick | boolean | `false`
-| `"daytimeSync"` | synchronizes the texture animation to the current game time. For an animation lasting one full Minecraft day, this means the first frame of the animation will be at game time 0, 24000, 48000, etc. Animations sync up to one Minecraft year (8,760,000 ticks). | boolean | `false`
+| `"daytimeSync"` | synchronizes the texture animation to the current game time. For an animation lasting one full Minecraft day, this means the first frame of the animation will be at game time 0, 24,000, 48,000, etc. Animations sync up to one Minecraft year (8,760,000 ticks). | boolean | `false`
 | `"width"` | frame width (pixels) | integer | guessed from image dimensions
 | `"height"` | frame height (pixels) | integer | guessed from image dimensions
 | `"frametime"` | frame length (ticks or 1/20th of a second) | integer | `1`
