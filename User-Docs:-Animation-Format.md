@@ -2,7 +2,8 @@ This guide aims to show you how to use Minecraft's default animation format to a
 
 ## Table of Contents
 * [Vanilla's Format vs. MoreMcmeta's Format](#vanillas-format-vs-moremcmetas-format)
-    * [Vanilla-Animated vs. MoreMcmeta-Animated Textures List](#vanilla-animated-vs-moremcmeta-animated-textures-list)
+    * [Custom Animation Parameters](#custom-animation-parameters)
+    * [MoreMcmeta-Supported Textures](#moremcmeta-supported-textures)
 * [Animation Properties](#animation-properties)
     * [Structure](#structure)
     * [Property Definitions](#property-definitions)
@@ -13,19 +14,15 @@ This guide aims to show you how to use Minecraft's default animation format to a
     * [Image Example](#image-example)
 
 ## Vanilla's Format vs. MoreMcmeta's Format
-Presently, the only change MoreMcmeta makes to the default animation format is using `.moremcmeta` as the file extension instead of `.mcmeta`.
+The main change MoreMcmeta makes to the default animation format is using `.moremcmeta` as the file extension instead of `.mcmeta`. MoreMcmeta also adds new parameters and supports animating more types of textures.
 
-MoreMcmeta also supports additional, non-animation parameters: `blur` and `clamp`. Vanilla supports these extra parameters for non-animated textures only.
+### Custom Animation Parameters
+MoreMcmeta supports additional, non-animation parameters for animated textures: `blur` and `clamp`. Vanilla supports these extra parameters for non-animated textures only.
 
-### Vanilla-Animated vs. MoreMcmeta-Animated Textures List
-Use the **vanilla format** for these types of textures:
-* blocks and tile entities
-* items
-* paintings
-* particles
-* status effect icons ("mob effects")
+Other parameters are not available in vanilla: `daytimeSync`.
 
-Use the **MoreMcmeta format** for these types of textures:
+### MoreMcmeta-Supported Textures
+Version 3.0.0+ of MoreMcmeta supports animating almost any texture, including textures that you can already animate in vanilla:
 * mobs
 * other entities (such as the fishing rod's bobber)
 * armor
@@ -33,6 +30,13 @@ Use the **MoreMcmeta format** for these types of textures:
 * GUIs (including main menu textures besides the Mojang logo)
 * map backgrounds
 * "miscellaneous" textures (such as the enchantment glint and the shadow)
+* blocks and tile entities
+* items
+* paintings
+* particles
+* status effect icons ("mob effects")
+
+This means you can apply MoreMcmeta-only parameters to blocks, items, etc. by using a `.moremcmeta` file instead of a `.mcmeta` file.
 
 You cannot animate colormaps because they are only used when a chunk reloads.
 
@@ -46,6 +50,7 @@ See [Examples](#moremcmeta-examples) for examples of correct syntax. This chart 
 |   +-- "clamp"
 +-- "animation"
 |   +-- "interpolate"
+|   +-- "daytimeSync"
 |   +-- "width"
 |   +-- "height"
 |   +-- "frametime"
@@ -64,6 +69,7 @@ All of these properties are optional. The default value will be used if you do n
 | `"blur"` | blurs the texture | boolean | `false`
 | `"clamp"` | prevents the texture from repeating. Only use `true` when undesirable repeating is visible. | boolean | `false`
 | `"interpolate"` | generates transitional frames between frames that are longer than one tick | boolean | `false`
+| `"daytimeSync"` | synchronizes the texture animation to the current game time. For an animation lasting one full Minecraft day, this means the first frame of the animation will be at game time 0, 24000, 48000, etc. Animations sync up to one Minecraft year (8,760,000 ticks). | boolean | `false`
 | `"width"` | frame width (pixels) | integer | guessed from image dimensions
 | `"height"` | frame height (pixels) | integer | guessed from image dimensions
 | `"frametime"` | frame length (ticks or 1/20th of a second) | integer | `1`
@@ -101,6 +107,7 @@ Note that `.moremcmeta` is the file extension; a file called `inventory.png.more
     },
     "animation": {
         "interpolate": true,
+        "daytimeSync": true,
         "width": 64,
         "height": 64,
         "frametime": 10,
