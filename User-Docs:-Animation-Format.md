@@ -69,7 +69,7 @@ All of these properties are optional. The default value will be used if you do n
 | `"blur"` | blurs the texture | boolean | `false`
 | `"clamp"` | prevents the texture from repeating. Only use `true` when undesirable repeating is visible. | boolean | `false`
 | `"interpolate"` | generates transitional frames between frames that are longer than one tick | boolean | `false`
-| `"daytimeSync"` | synchronizes the texture animation to the current day time. Animations sync up to one Minecraft day (24,000 ticks) and wobble in the Nether like the clock. For an animation lasting half of a Minecraft day, this means the first frame of the animation will be at game time 0 (sunrise), 12,000 (noon), 24,000, 36,000, etc. in the Overworld. | boolean | `false`
+| `"daytimeSync"` | synchronizes the texture animation to the current day time. Animations sync up to one Minecraft day (24,000 ticks) and change direction randomly in the Nether like the clock. For an animation lasting half of a Minecraft day, this means the first frame of the animation will be at game time 0 (sunrise), 12,000 (noon), 24,000, 36,000, etc. in the Overworld. | boolean | `false`
 | `"width"` | frame width (pixels) | integer | guessed from image dimensions
 | `"height"` | frame height (pixels) | integer | guessed from image dimensions
 | `"frametime"` | frame length (ticks or 1/20th of a second) | integer | `1`
