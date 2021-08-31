@@ -12,4 +12,4 @@ Like most Java projects, MoreMcmeta organizes code into packages. This page expl
 
 Tests and mocks related to each unit go into the same package in the `test` directory.
 
-Mod loader-specific code should go in the `forge` or `fabric` directories but in the same packages. Shared code should go in the `common` directory.
+Shared code should go in the `common` directory. Mod loader-specific code should go in the `forge` or `fabric` directories. Mod loader-specific packages should mimic how common packages are organized.
