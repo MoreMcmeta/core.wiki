@@ -8,7 +8,8 @@ MoreMcmeta responds to a series of events in Minecraft that are not immediately 
 * A client tick listener that will update built MoreMcmeta textures is registered.
 * MoreMcmeta adds a custom resource pack to the resource manager. The pack indicates that it contains all the MoreMcmeta textures and their metadata.
 * Resource reloading on startup begins. MoreMcmeta textures are loaded in parallel and queued in a pre-built state. Any preloaded textures that have the same location as MoreMcmeta ones are removed.
-    * Removing preloaded textures from the texture manager prevents the preloaded textures (like title screen textures) from adding themselves back after resource reloading completes. It also disables preloading for MoreMcmeta textures in case MoreMcmeta's listener finishes before preloading completes.
+    * Preloaded textures include the title screen textures, like the Minecraft logo.
+    * Removing preloaded textures from the texture manager prevents the preloaded textures from adding themselves back after resource reloading completes.
 * Most vanilla listeners finish reloading. The texture manager resets itself, triggering preloaded textures to register themselves again asynchronously. The preloaded textures in MoreMcmeta texture locations that were removed will not reset.
 * The texture atlases retrieve metadata for their sprites, but the custom pack MoreMcmeta added earlier provides metadata with a single-frame animation. This ensures the entire animation is not stitched to the atlas; only the first frame is stitched. Texture stitching finishes.
 * A callback to indicate that all reload listeners have completed fires. It tells the pre-built texture queue to finish the building process. The queue searches the texture atlases to determine if a MoreMcmeta texture is a sprite and adds special upload code if so. The built texture is then added to the texture manager and begins ticking.
