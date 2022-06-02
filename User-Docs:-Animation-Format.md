@@ -66,8 +66,8 @@ All of these properties are optional. The default value will be used if you do n
 
 | Property | Description | Type | Default |
 | ---      | ---         | ---  | ---
-| `"blur"` | blurs the texture | boolean | `false`
-| `"clamp"` | prevents the texture from repeating. Only use `true` when undesirable repeating is visible. | boolean | `false`
+| `"blur"` | blurs the texture. Not all textures support the `"blur"` parameter. Use `true` for textures that are blurred in the vanilla game (such as the pumpkin overlay). | boolean | `false`
+| `"clamp"` | fills extra space by repeating the edges of a texture instead of the entire texture. Not all textures support the `"clamp"` parameter. Use `true` for textures that are clamped in the vanilla game (such as the shadow texture). | boolean | `false`
 | `"interpolate"` | generates transitional frames between frames that are longer than one tick | boolean | `false`
 | `"daytimeSync"` | synchronizes the texture animation to the current day time. Animations sync up to one Minecraft day (24,000 ticks) and change direction randomly in the Nether like the clock. For an animation lasting half of a Minecraft day, this means the first frame of the animation will be at game time 0 (day), 12,000 (sunset), 24,000, 36,000, etc. in the Overworld. | boolean | `false`
 | `"width"` | frame width (pixels) | integer | guessed from image dimensions
