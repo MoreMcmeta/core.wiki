@@ -62,8 +62,8 @@ There are three packages for the MoreMcmeta API:
 * `moremcmeta-fabric` contains common code and Fabric-specific code
 * `moremcmeta-forge` contains common code and Forge-specific code
 
-If you're building a Forge-only or Fabric-only project, you can simply depend on either the `moremcmeta-fabric` or 
-`moremcmeta-forge` module. If you're building a multi-loader project, your loader-independent subproject should depend 
+If you're building a Forge-only or Fabric-only project, you can simply depend on either the `moremcmeta-forge` or 
+`moremcmeta-fabric` module. If you're building a multi-loader project, your loader-independent subproject should depend 
 on `moremcmeta-common`, and the loader-specific subprojects should depend on the corresponding MoreMcmeta package.
 
 ## Authenticate to GitHub Packages
