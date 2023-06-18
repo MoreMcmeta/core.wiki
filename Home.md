@@ -3,6 +3,8 @@ Welcome to the MoreMcmeta wiki!
 This wiki has two types of documentation: one for developers and one for regular users and resource pack authors. The sidebar has an organized list of all pages.
 
 ## I'm a Developer
+**Plugin Docs** are written for developers who want to create plugins that use MoreMcmeta's texture configuration API. The [overview](https://github.com/MoreMcmeta/core/wiki/Plugin-Docs:-Overview) is the best place to learn more.
+
 **Dev Docs** are written for developers or technically-knowledgeable people interested in how MoreMcmeta works. If you're looking for an overview of what MoreMcmeta does from a technical perspective, the [timeline](https://github.com/MoreMcmeta/core/wiki/Dev-Docs:-Timeline) is a good place to start.
 
 ## I'm a Minecraft Player or Resource Pack Author
