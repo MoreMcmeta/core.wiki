@@ -19,7 +19,7 @@ The main change MoreMcmeta makes to the default animation format is using `.more
 ### Custom Animation Parameters
 MoreMcmeta supports additional, non-animation parameters for animated textures: `blur` and `clamp`. Vanilla supports these extra parameters for non-animated textures only.
 
-Other parameters are not available in vanilla: `daytimeSync`.
+Other parameters are not available in vanilla: `daytimeSync` (3.0.0+) and `smoothAlpha` (4.0.0+).
 
 ### MoreMcmeta-Supported Textures
 Version 3.0.0+ of MoreMcmeta supports animating almost any texture, including textures that you can already animate in vanilla:
@@ -69,7 +69,8 @@ All of these properties are optional. The default value will be used if you do n
 | `"blur"` | blurs the texture. Not all textures support the `"blur"` parameter. Use `true` for textures that are blurred in the vanilla game (such as the pumpkin overlay). | boolean | `false`
 | `"clamp"` | fills extra space by repeating the edges of a texture instead of the entire texture. Not all textures support the `"clamp"` parameter. Use `true` for textures that are clamped in the vanilla game (such as the shadow texture). | boolean | `false`
 | `"interpolate"` | generates transitional frames between frames that are longer than one tick | boolean | `false`
-| `"daytimeSync"` | synchronizes the texture animation to the current day time. Animations sync up to one Minecraft day (24,000 ticks) and change direction randomly in the Nether like the clock. For an animation lasting half of a Minecraft day, this means the first frame of the animation will be at game time 0 (day), 12,000 (sunset), 24,000, 36,000, etc. in the Overworld. | boolean | `false`
+| `"smoothAlpha"` | if `interpolate` is `true`, smoothly transitions between frames of different alpha values. **Supported in 4.0.0+ only.** | boolean | `false`
+| `"daytimeSync"` | synchronizes the texture animation to the current day time. Animations sync up to one Minecraft day (24,000 ticks) and change direction randomly in the Nether like the clock. For an animation lasting half of a Minecraft day, this means the first frame of the animation will be at game time 0 (day), 12,000 (sunset), 24,000, 36,000, etc. in the Overworld. **Supported in 3.0.0+ only.** | boolean | `false`
 | `"width"` | frame width (pixels) | integer | guessed from image dimensions
 | `"height"` | frame height (pixels) | integer | guessed from image dimensions
 | `"frametime"` | frame length (ticks or 1/20th of a second) | integer | `1`
@@ -107,6 +108,7 @@ Note that `.moremcmeta` is the file extension; a file called `inventory.png.more
     },
     "animation": {
         "interpolate": true,
+        "smoothAlpha": true,
         "daytimeSync": true,
         "width": 64,
         "height": 64,
