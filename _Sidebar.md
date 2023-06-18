@@ -1,4 +1,11 @@
-**Dev Docs** are written for developers.
+**Plugin Docs** are written for plugin developers.
+* [Plugin Docs: Overview](https://github.com/soir20/MoreMcmeta/wiki/Plugin-Docs:-Overview)
+* [Plugin Docs: Overview](https://github.com/soir20/MoreMcmeta/wiki/Plugin-Docs:-Maven)
+* [Plugin Docs: Overview](https://github.com/soir20/MoreMcmeta/wiki/Plugin-Docs:-Plugin-Registration)
+* [Plugin Docs: Overview](https://github.com/soir20/MoreMcmeta/wiki/Plugin-Docs:-Parser-Plugins)
+* [Plugin Docs: Overview](https://github.com/soir20/MoreMcmeta/wiki/Plugin-Docs:-Texture-Plugins)
+
+**Dev Docs** are written for MoreMcmeta developers.
 * [Dev Docs: Package Structure](https://github.com/soir20/MoreMcmeta/wiki/Dev-Docs:-Package-Structure)
 * [Dev Docs: Timeline](https://github.com/soir20/MoreMcmeta/wiki/Dev-Docs:-Timeline)
 * [Dev Docs: Unit Testing](https://github.com/soir20/MoreMcmeta/wiki/Dev-Docs:-Unit-Testing)
