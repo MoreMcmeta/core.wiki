@@ -1,6 +1,6 @@
 Welcome to the MoreMcmeta wiki!
 
-This wiki has two types of documentation: one for developers and one for regular users and resource pack authors. The sidebar has an organized list of all pages.
+This wiki has three types of documentation: one for plugin developers, one for MoreMcmeta core developers, and one for regular users and resource pack authors. The sidebar has an organized list of all pages.
 
 ## I'm a Developer
 **Plugin Docs** are written for developers who want to create plugins that use MoreMcmeta's texture configuration API. The [overview](https://github.com/MoreMcmeta/core/wiki/Plugin-Docs:-Overview) is the best place to learn more.
