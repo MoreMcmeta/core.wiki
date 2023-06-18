@@ -184,4 +184,4 @@ You should specify frame width and height in the `.moremcmeta` file if you do no
 ### Image Example
 An animated inventory texture with the column format:
 
-![animated inventory texture with the column format](https://github.com/soir20/MoreMcmeta/blob/main/info/img/inventory-column-example.png?raw=true)
+![animated inventory texture with the column format](https://github.com/MoreMcmeta/core/blob/4.x-1.20/info/img/inventory-column-example.png?raw=true)
