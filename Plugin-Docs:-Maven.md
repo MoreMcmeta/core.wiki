@@ -12,6 +12,7 @@ subprojects {
     dependencies {
         // project.name is one of common, forge, fabric
         // moremcmeta_version is the Minecraft and MoreMcmeta versions hyphenated, such as 1.20.1-4.0.0
+        // Define moremcmeta_version in gradle.properties in your git repository
         modImplementation "io.github.moremcmeta:moremcmeta-${project.name}:${project.moremcmeta_version}"
         
         // ...
