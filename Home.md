@@ -10,6 +10,6 @@ This wiki has three types of documentation: one for plugin developers, one for M
 ## I'm a Minecraft Player or Resource Pack Author
 **User Docs** are written for regular Minecraft players and resource pack authors who want to use MoreMcmeta.
 
-If you're a pack author, the [format guide](https://github.com/MoreMcmeta/core/wiki/User-Docs:-Animation-Format) will help you set up your textures and metadata files to use MoreMcmeta.
+If you're a pack author, the [format guide](https://github.com/MoreMcmeta/core/wiki/User-Docs:-Animation-Format) will help you set up your textures and metadata files to use MoreMcmeta. You can also learn about how to [install plugins](https://github.com/MoreMcmeta/core/wiki/User-Docs:-Install-Plugins).
 
 If you're having trouble with MoreMcmeta, the [troubleshooting guide](https://github.com/MoreMcmeta/core/wiki/User-Docs:-Troubleshooting) can help you resolve some issues.
