@@ -1,6 +1,6 @@
 This guide aims to show you how to use MoreMcmeta's emissive format to animate Minecraft textures with MoreMcmeta 4.0.0+.
 
-**You must have the emissive plugin installed for your metadata files to have an effect.**
+**You must have the emissive plugin [installed](https://github.com/MoreMcmeta/core/wiki/User-Docs:-Install-Plugins) for your metadata files to have an effect.**
 
 # OptiFine Format
 MoreMcmeta also supports the OptiFine format for emissive textures. Please see the [OptiFine documentation](https://github.com/sp614x/optifine/blob/master/OptiFineDoc/doc/emissive.properties) for details about this format.
