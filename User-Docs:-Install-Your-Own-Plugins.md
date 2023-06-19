@@ -1,6 +1,6 @@
 MoreMcmeta aims to be as broadly compatible as possible by minimizing invasive changes to Minecraft's code. However, some features do require changes that might cause incompatibility. Limited development time also means new features can take a long time to be released.
 
-To remedy these issues, MoreMcmeta enables other developers to create their own plugins that add new features. They can create plugins that allow you to use new metadata file formats or add special effects to textures.
+To remedy these issues, MoreMcmeta (4.0.0+) enables other developers to create their own plugins that add new features. They can create plugins that allow you to use new metadata file formats or add special effects to textures.
 
 # Install a Plugin
 One or more plugins can be bundled with a mod. To install the plugins, simply install the mod normally. (Add it to your `mods` folder.)
