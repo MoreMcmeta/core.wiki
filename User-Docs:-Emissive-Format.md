@@ -18,10 +18,10 @@ See [Examples](#moremcmeta-examples) for examples of correct syntax. This chart 
 ## Property Definitions
 All of these properties are optional. The default value will be used if you do not specify them.
 
-| Property | Description | Type | Default |
-| ---      | ---         | ---  | ---
-| `"texture"` | full path to a texture to use as the overlay | string | required
-| `"emissive"` | whether the overlay should be emissive | boolean | `false`
+| Property | Description | Type | Required? | Default |
+| ---      | ---         | ---  | ---       | ---
+| `"texture"` | full path to a texture to use as the overlay | string | required | N/A
+| `"emissive"` | whether the overlay should be emissive | boolean | optional | `false`
 
 # `.moremcmeta` Examples
 ## Bare Minimum
