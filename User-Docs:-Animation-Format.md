@@ -1,6 +1,6 @@
 This guide aims to show you how to use Minecraft's default animation format to animate Minecraft textures with MoreMcmeta.
 
-## Table of Contents
+# Table of Contents
 * [Vanilla's Format vs. MoreMcmeta's Format](#vanillas-format-vs-moremcmetas-format)
     * [Custom Animation Parameters](#custom-animation-parameters)
     * [MoreMcmeta-Supported Textures](#moremcmeta-supported-textures)
@@ -13,15 +13,15 @@ This guide aims to show you how to use Minecraft's default animation format to a
 * [Image Layout](#image-layout)
     * [Image Example](#image-example)
 
-## Vanilla's Format vs. MoreMcmeta's Format
+# Vanilla's Format vs. MoreMcmeta's Format
 The main change MoreMcmeta makes to the default animation format is using `.moremcmeta` as the file extension instead of `.mcmeta`. MoreMcmeta also adds new parameters and supports animating more types of textures.
 
-### Custom Animation Parameters
+## Custom Animation Parameters
 MoreMcmeta supports additional, non-animation parameters for animated textures: `blur` and `clamp`. Vanilla supports these extra parameters for non-animated textures only.
 
 Other parameters are not available in vanilla: `daytimeSync` (3.0.0+) and `smoothAlpha` (4.0.0+).
 
-### MoreMcmeta-Supported Textures
+## MoreMcmeta-Supported Textures
 Version 3.0.0+ of MoreMcmeta supports animating almost any texture, including textures that you can already animate in vanilla:
 * mobs
 * other entities (such as the fishing rod's bobber)
@@ -40,8 +40,8 @@ This means you can apply MoreMcmeta-only parameters to blocks, items, etc. by us
 
 You cannot animate colormaps because they are only used when a chunk reloads.
 
-## Animation Properties
-### Structure
+# Animation Properties
+## Structure
 See [Examples](#moremcmeta-examples) for examples of correct syntax. This chart merely describes how properties are nested.
 ```
 .
@@ -61,7 +61,7 @@ See [Examples](#moremcmeta-examples) for examples of correct syntax. This chart 
         |   +-- "time"
 ``` 
 
-### Property Definitions
+## Property Definitions
 All of these properties are optional. The default value will be used if you do not specify them.
 
 | Property | Description | Type | Default |
@@ -78,10 +78,10 @@ All of these properties are optional. The default value will be used if you do n
 | `"index"` | the index of an individual frame (0 for first frame) | integer | determined from order of frames in image
 | `"time"` | length of a specific frame | integer | value of `frametime`
 
-### Rectangular Frames
+## Rectangular Frames
 It is recommended that you explicitly define a frame width and height for rectangular frames. When you do not provide a width and a height, the mod tries to guess what those values are. It is more difficult to guess the dimensions of rectangular frames, which may cause MoreMcmeta to not animate some textures.
 
-### File Names
+## File Names
 The file name of the `.moremcmeta` file must match the original texture's name **exactly** with the `.moremcmeta` suffix appended.
 
 For example:
@@ -91,15 +91,15 @@ For example:
 
 Note that `.moremcmeta` is the file extension; a file called `inventory.png.moremcmeta.txt` is incorrect. You may need to enable file extension visibility in your file explorer to change the extension.
 
-### `.moremcmeta` Examples
-#### Bare Minimum
+## `.moremcmeta` Examples
+### Bare Minimum
 ```
 {
   "animation": {}
 }
 ```
 
-#### All Properties
+### All Properties
 ```
 {
     "texture": {
@@ -129,7 +129,7 @@ Note that `.moremcmeta` is the file extension; a file called `inventory.png.more
 }
 ```
 
-#### Frame Time and Interpolation
+### Frame Time and Interpolation
 ```
 {
     "animation": {
@@ -139,7 +139,7 @@ Note that `.moremcmeta` is the file extension; a file called `inventory.png.more
 }
 ```
 
-#### Rectangular Frames
+### Rectangular Frames
 ```
 {
     "animation": {
@@ -149,7 +149,7 @@ Note that `.moremcmeta` is the file extension; a file called `inventory.png.more
 }
 ```
 
-## Image Layout
+# Image Layout
 Animated textures should be `.png` files with the exact same name as their `.moremcmeta` files, minus the `.moremcmeta` suffix.
 * `bat.png.moremcmeta` > `bat.png`
 * `moon_phases.png.moremcmeta` > `moon_phases.png`
