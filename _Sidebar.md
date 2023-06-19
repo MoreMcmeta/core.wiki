@@ -1,5 +1,6 @@
 **User Docs** are written for regular Minecraft players and resource pack authors.
 * [User Docs: Animation Format](https://github.com/MoreMcmeta/core/wiki/User-Docs:-Animation-Format)
+* [User Docs: Install Your Own Plugins](https://github.com/MoreMcmeta/core/wiki/User-Docs:-Install-Your-Own-Plugins)
 * [User Docs: Troubleshooting](https://github.com/MoreMcmeta/core/wiki/User-Docs:-Troubleshooting)
 
 **Plugin Docs** are written for plugin developers.
