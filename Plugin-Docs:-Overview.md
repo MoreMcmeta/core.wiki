@@ -37,6 +37,9 @@ Parser plugins implement the metadata parsing phase for a particular metadata fi
 Texture plugins implement the metadata analysis and component building phases. They implement the 
 `MoreMcmetaTexturePlugin` interface. See the [texture plugin documentation](https://github.com/MoreMcmeta/core/wiki/Plugin-Docs:-Texture-Plugins) for more details.
 
+## Java Packages
+MoreMcmeta provides the `moremcmeta.api` Java package and its loader-specific counterparts for you to use. **Do not use code from `impl` packages.** MoreMcmeta will take care to avoid breaking changes to the API and use [semantic versioning](https://semver.org/) to indicate the scope of changes. `impl` code is internal and will change without warning and without regard to how plugins use it. If there is something missing from the API, please create a [feature request](https://github.com/MoreMcmeta/core/issues).
+
 # Developing a New Plugin: Getting Started
 Read more plugin development documentation to create your own plugin:
 
