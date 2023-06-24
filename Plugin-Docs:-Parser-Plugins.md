@@ -27,7 +27,7 @@ should be inside the sub view for each section.
 
 The ordering of sections in the `MetadataView` returned by `parse()` is the order in which plugins will be applied. If 
 the underlying file format is inherently unordered, then you should provide a way for users to set the order. For 
-example, JSON objects are considered unordered. MoreMcmeta's default JSON (`.moremcmeta`/`.mcmeta`) plugin allows users 
+example, JSON objects are considered unordered. MoreMcmeta's default JSON (`.moremcmeta`) plugin allows users 
 to specify a `layer` that determines the order in which plugins are applied; otherwise, it defaults to alphabetical 
 order. At minimum, the ordering of sections should be deterministic so that for a given texture, plugins are applied in 
 the same order every time the game runs.
