@@ -24,14 +24,14 @@ You can apply at most 100 plugins to a texture.
 # Change the Order Plugins Are Applied
 You can control the order in which plugins are applied to a texture. For example, say there was a `grayscale` plugin that makes textures gray and a `vines` plugin that adds vines to a texture. If you apply the grayscale plugin and then the vines plugin, the vines will be their normal color. If you apply the vines plugin and then the grayscale plugins, the vines will be made gray.
 
-Every metadata file format has its own method to control the ordering of plugins. The rest of this section covers how to change the order for `.moremcmeta` and `.mcmeta` files.
+Every metadata file format has its own method to control the ordering of plugins. The rest of this section covers how to change the order for `.moremcmeta` files.
 
 You can use the `layer` option to control . By default, all plugins have layer `0`. A lower `layer` value means the plugin will be applied earlier. If two or more plugins have the same layer, they will be applied in **alphabetical order**. For example:
 * `grayscale` (layer -1), `vines` (layer 2) -> `grayscale` applied first, `vines` applied second
 * `grayscale` (layer 2), `vines` (layer -1) -> `vines` applied first, `grayscale` applied second
 * `grayscale` (layer 0), `vines` (layer 0) -> `grayscale` applied first, `vines` applied second
 
-**The actual order of metadata in the `.moremcmeta`/`.mcmeta` files does not matter.** In this `.moremcmeta` file, `grayscale` will be applied before `vines`.
+**The actual order of metadata in the `.moremcmeta` files does not matter.** In this `.moremcmeta` file, `grayscale` will be applied before `vines`.
 
 ```json
 {
