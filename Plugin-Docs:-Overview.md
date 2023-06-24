@@ -11,7 +11,7 @@ want and what Minecraft version(s) they want, as long as MoreMcmeta supports tho
 # Overview of MoreMcmeta Client-Side Plugins
 MoreMcmeta divides texture configuration into three phases: metadata parsing, metadata analysis, and component building.
 
-**Metadata parsing** reads metadata files in various formats, such as `.properties`, `.moremcmeta`, and `.mcmeta`. 
+**Metadata parsing** reads metadata files in various formats, such as `.properties` and `.moremcmeta`. 
 Every metadata file is parsed into a `MetadataView`, an immutable, format-independent representation of the metadata. 
 When multiple metadata files of the same format are associated with the same texture, they are combined into a single 
 `MetadataView`. (Multiple metadata files of *different* formats are not allowed to apply to the same texture.)
@@ -50,5 +50,5 @@ Read more plugin development documentation to create your own plugin:
 
 # Plugin Examples
 MoreMcmeta provides a [plugin template](https://github.com/MoreMcmeta/plugin-template) that contains an example Gradle configuration. MoreMcmeta's default plugins also serve as examples of complete implementations:
-* parser plugins: [`.properties` plugin](https://github.com/MoreMcmeta/properties-parser-plugin), [`.moremcmeta`/`.mcmeta` plugin](https://github.com/MoreMcmeta/json-parser-plugin)
+* parser plugins: [`.properties` plugin](https://github.com/MoreMcmeta/properties-parser-plugin), [`.moremcmeta` plugin](https://github.com/MoreMcmeta/json-parser-plugin)
 * texture plugins: [animation plugin](https://github.com/MoreMcmeta/animation-plugin), [blur/clamp plugin](https://github.com/MoreMcmeta/texture-plugin)
