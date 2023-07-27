@@ -1,4 +1,4 @@
-This guide aims to show you how to use MoreMcmeta's emissive format to animate Minecraft textures with MoreMcmeta 4.0.0+.
+This guide aims to show you how to use MoreMcmeta's emissive format to make Minecraft textures emissive with MoreMcmeta 4.0.0+.
 
 **You must have the emissive plugin [installed](https://github.com/MoreMcmeta/core/wiki/User-Docs:-Install-Plugins) for your metadata files to have an effect.**
 
