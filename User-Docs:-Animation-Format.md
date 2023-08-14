@@ -4,6 +4,7 @@ This guide aims to show you how to use Minecraft's default animation format to a
 * [Vanilla's Format vs. MoreMcmeta's Format](#vanillas-format-vs-moremcmetas-format)
     * [Custom Animation Parameters](#custom-animation-parameters)
     * [MoreMcmeta-Supported Textures](#moremcmeta-supported-textures)
+* [OptiFine Format](#optifine-format)
 * [Animation Properties](#animation-properties)
     * [Structure](#structure)
     * [Property Definitions](#property-definitions)
@@ -22,7 +23,7 @@ MoreMcmeta supports additional, non-animation parameters for animated textures: 
 Other parameters are not available in vanilla: `daytimeSync` (3.0.0+) and `smoothAlpha` (4.0.0+).
 
 ## MoreMcmeta-Supported Textures
-Version 3.0.0+ of MoreMcmeta supports animating almost any texture, including textures that you can already animate in vanilla:
+MoreMcmeta supports animating almost any texture, including textures that you can already animate in vanilla:
 * mobs
 * other entities (such as the fishing rod's bobber)
 * armor
@@ -35,10 +36,29 @@ Version 3.0.0+ of MoreMcmeta supports animating almost any texture, including te
 * paintings
 * particles
 * status effect icons ("mob effects")
+* pack icons (4.2.0+)
 
 This means you can apply MoreMcmeta-only parameters to blocks, items, etc. by using a `.moremcmeta` file instead of a `.mcmeta` file.
 
 You cannot animate colormaps because they are only used when a chunk reloads.
+
+# OptiFine Format
+
+Please see the [OptiFine documentation](https://github.com/sp614x/optifine/blob/master/OptiFineDoc/doc/custom_animations.txt) for details about animating textures with OptiFine `.properties` files.
+
+## Pack Icons
+
+MoreMcmeta adds support for animating pack icons with `.properties` files, which is not present in OptiFine.
+
+**You must place animations for `pack.png` at the root of the resource pack with particular names.** The animation frames (`.png` file) and the animation metadata (`.properties` file) must be in the same folder as `pack.png`. Furthermore, the animation files must be named `pack_anim<index>.png` and `pack_anim<index>.properties`, where `<index>` starts at 0 and increments sequentially. For example, a pack icon with three animations should have the following files at the resource pack's root:
+
+* `pack_anim0.png` and `pack_anim0.properties`
+* `pack_anim1.png` and `pack_anim1.properties`
+* `pack_anim2.png` and `pack_anim2.properties`
+
+If files `pack_anim4.png` and `pack_anim4.properties` were also present, MoreMcmeta would ignore these two files because they are not named sequentially.
+
+The `from` and `to` parameters of `pack.png` animations are ignored.
 
 # Animation Properties
 ## Structure
