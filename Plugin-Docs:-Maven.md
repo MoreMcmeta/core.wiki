@@ -52,6 +52,21 @@ allprojects {
 Architectury is not required to use MoreMcmeta. You can include MoreMcmeta in a typical Forge-only or Fabric-only 
 project if you only wish to support one loader, or if you use a different mechanism to support both loaders.
 
+## Forge Gradle Default Plugin Deobfuscation
+If you're using Forge Gradle, you need to deobfuscate MoreMcmeta's default plugins that are included as jar-in-jars:
+
+```groovy
+dependencies {
+    implementation fg.deobf("io.github.moremcmeta:moremcmeta-forge:1.20.1-4.2.3")
+    runtimeOnly fg.deobf("io.github.moremcmeta:json-parser-plugin-forge:1.20.1-1.1.0")
+    runtimeOnly fg.deobf("io.github.moremcmeta:properties-parser-plugin-forge:1.20.1-1.1.2")
+    runtimeOnly fg.deobf("io.github.moremcmeta:animation-plugin-forge:1.20.1-1.0.0")
+    runtimeOnly fg.deobf("io.github.moremcmeta:texture-plugin-forge:1.20.1-1.0.0")
+}
+```
+
+Check MoreMcmeta core's `build.gradle` for the most current list of default plugins and their versions.
+
 # GitHub Packages
 MoreMcmeta makes official Maven packages available through 
 [GitHub Packages](https://github.com/orgs/MoreMcmeta/packages?repo_name=core). The URL of the Maven repository is 
@@ -63,9 +78,8 @@ There are three packages for the MoreMcmeta API:
 * `moremcmeta-fabric` contains common code and Fabric-specific code
 * `moremcmeta-forge` contains common code and Forge-specific code
 
-If you're building a Forge-only or Fabric-only project, you can simply depend on either the `moremcmeta-forge` or 
-`moremcmeta-fabric` module. If you're building a multi-loader project, your loader-independent subproject should depend 
-on `moremcmeta-common`, and the loader-specific subprojects should depend on the corresponding MoreMcmeta package.
+Loader-independent subprojects should depend on `moremcmeta-common`, and the loader-specific subprojects should 
+depend on the corresponding MoreMcmeta package.
 
 ## Authenticate to GitHub Packages
 GitHub Packages requires you to use a [GitHub access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) 
