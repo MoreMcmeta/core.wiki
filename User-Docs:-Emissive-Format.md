@@ -13,6 +13,7 @@ See [Examples](#moremcmeta-examples) for examples of correct syntax. This chart 
 +-- "overlay"
 |   +-- "texture"
 |   +-- "emissive"
+|   +-- "transparency"
 ``` 
 
 ## Property Definitions
@@ -22,6 +23,7 @@ All of these properties are optional. The default value will be used if you do n
 | ---      | ---         | ---  | ---       | ---
 | `"texture"` | full path to a texture to use as the overlay | string | required | N/A
 | `"emissive"` | whether the overlay should be emissive | boolean | optional | `false`
+| `"transparency"` | `translucent` enables partial transparency. `auto` determines an appropriate transparency based on the transparency of the block or entity. The transparency used with the `auto` setting may change between versions. If you need partial transparency, always use the `translucent` setting. | string | optional | `auto`
 
 # `.moremcmeta` Examples
 ## Bare Minimum
@@ -39,6 +41,17 @@ All of these properties are optional. The default value will be used if you do n
     "overlay": {
         "texture": "minecraft:textures/block/spruce_sapling.png",
         "emissive": true
+    }
+}
+```
+
+## Partially-Transparent Emissive Overlay
+```
+{
+    "overlay": {
+        "texture": "minecraft:textures/block/spruce_sapling.png",
+        "emissive": true,
+        "transparency": "translucent"
     }
 }
 ```
