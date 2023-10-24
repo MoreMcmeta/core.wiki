@@ -23,7 +23,7 @@ All of these properties are optional. The default value will be used if you do n
 | ---      | ---         | ---  | ---       | ---
 | `"texture"` | full path to a texture to use as the overlay | string | required | N/A
 | `"emissive"` | whether the overlay should be emissive | boolean | optional | `false`
-| `"transparency"` | `translucent` enables partial transparency. `auto` determines an appropriate transparency based on the transparency of the block or entity. The transparency used with the `auto` setting may change between versions. If you need partial transparency, always use the `translucent` setting. | string | optional | `auto`
+| `"transparency"` | `translucent` enables partial transparency. `auto` determines an appropriate transparency based on the transparency of the block or entity. The transparency used with the `auto` setting may change between versions and may not be consistent between mod loaders or Minecraft versions. If you need partial transparency, always use the `translucent` setting. | string | optional | `auto`
 
 # `.moremcmeta` Examples
 ## Bare Minimum
