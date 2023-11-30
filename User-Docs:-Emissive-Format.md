@@ -55,3 +55,6 @@ All of these properties are optional. The default value will be used if you do n
     }
 }
 ```
+
+# Synchronizing Overlay and Base Texture Animations
+If you want to synchronize an overlay's animation with its base texture's animation, *both* textures need to have their metadata defined in `.moremcmeta` files. MoreMcmeta's policy is to let vanilla manage `.mcmeta` animations, but vanilla and MoreMcmeta do not update animations at the same time, which leads to desynchronization. Using `.moremcmeta` files for the base texture and the overlay makes MoreMcmeta control both animations, so they'll always update at the same time.
