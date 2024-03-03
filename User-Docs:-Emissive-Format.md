@@ -56,5 +56,12 @@ All of these properties are optional. The default value will be used if you do n
 }
 ```
 
+# Overlays for Mod Textures
+Minecraft Forge uses a resource caching mechanism that can prevent overlays from loading if you don't include the base texture in your resource pack. For example, say there is a texture `advanced_furnace.png`, the base texture, included in Forge's mod resource pack. You add an overlay called `advanced_furnace_e.png` in your resource pack. To work with Forge's caching, then **you also need to include a copy of `advanced_furnace.png` in your resource pack** alongside `advanced_furnace_e.png`.
+
+The caching does not apply to non-mod resources, so including the base texture in your resource pack is optional for textures that aren't loaded by Forge.
+
+A fix on MoreMcmeta's side would disable Forge's caching mechanism, which could cause performance issues.
+
 # Synchronizing Overlay and Base Texture Animations
 If you want to synchronize an overlay's animation with its base texture's animation, *both* textures need to have their metadata defined in `.moremcmeta` files. MoreMcmeta's policy is to let vanilla manage `.mcmeta` animations, but vanilla and MoreMcmeta do not update animations at the same time, which leads to desynchronization. Using `.moremcmeta` files for the base texture and the overlay makes MoreMcmeta control both animations, so they'll always update at the same time.
